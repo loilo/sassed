@@ -20,7 +20,7 @@
     "@vite-pwa/nuxt": "^1.1.1",
     "nuxt": "^4.7.1",
     "nuxt-headlessui": "^1.2.3",
-    "pinia": "^4.1.0",
+    "pinia": "^4.1.1",
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "sass": "^1.109.0",
